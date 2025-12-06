@@ -142,7 +142,7 @@ HCI AI MAP/
 └── README.md           # This file
 ```
 
-## 🎨 Design Philosophy
+##  Design Philosophy
 
 The application follows Apple's Human Interface Guidelines, featuring:
 
@@ -152,7 +152,7 @@ The application follows Apple's Human Interface Guidelines, featuring:
 - **Accessibility**: High contrast, readable fonts, and intuitive interactions
 - **Minimalism**: Clean interface that doesn't overwhelm the user
 
-## 🔧 Configuration
+##  Configuration
 
 ### Environment Variables
 
@@ -212,4 +212,5 @@ This is a private project, but suggestions and feedback are welcome!
 ---
 
 **Built with ❤️ for exploring the world, one query at a time.**
+
 
